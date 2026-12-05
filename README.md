@@ -1,29 +1,47 @@
-# 💫 About Me:
-🔭 I’m currently working on building projects.<br>👯 I’m looking to collaborate on any projects or hackathons<br>🤝 I’m looking for help with currently nothing<br>🌱 I’m currently learning MERN Stack<br>💬 Ask me about AIML<br>⚡ Fun fact : Nothing for now
+<div align="center">
 
+# Suraj Laxman Shanbhag
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/suraj-shanbhag) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shanbhagsuraj84@gmail.com) 
+**Security engineer — detection engineering and applied ML**
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sankrityayana&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Sankrityayana&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sankrityayana&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build detections, then check whether they actually detect anything.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sankrityayana&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+[Portfolio](https://suraj-laxman-shanbhag.vercel.app) · [LinkedIn](https://www.linkedin.com/in/suraj-shanbhag/) · [Kaggle](https://www.kaggle.com/surajshanbhag15) · [Email](mailto:shanbhagsuraj@outlook.com)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Sankrityayana&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Sankrityayana&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Selected work
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sankrityayana&label=Profile%20views&color=0e75b6&style=flat" alt="sankrityayana" /> </p>
+**[One Attack Family](https://github.com/Sankrityayana/kaggle-one-attack-family)** · [Kaggle notebook](https://www.kaggle.com/code/surajshanbhag15/pr-auc-0-998-and-it-only-detects-one-attack-family)
+
+Intrusion detection on 1.11M network flows. Gradient-boosted trees reach PR-AUC 0.998 — then, measured at the number of alerts an analyst can actually read, the model catches **one attack family and 0 of 1,624** ransomware, theft, malware and backdoor attacks. That finding is the project.
+
+**[Microsoft Sentinel Threat Detection & Incident Investigation Lab](https://github.com/Sankrityayana/microsoft-sentinel-threat-detection-lab)**
+
+Azure SOC lab built end to end: Windows telemetry through Azure Monitor Agent into Log Analytics, **8 KQL hunting queries**, **3 scheduled analytics rules**, and **6 investigation records** with dispositions and the limits of the evidence.
+
+**[MailTrace](https://github.com/Sankrityayana/MailTrace-AI-Assisted-Email-Threat-Detection-and-Forensic-Analysis-Platform)**
+
+Email threat detection and forensic analysis — header parsing, SPF/DKIM/DMARC checks, indicator extraction, and reports that state what the evidence does and does not show.
+
+**[Threat Intelligence & Phishing Investigation Workbench](https://github.com/Sankrityayana/Threat-Intelligence-and-Phishing-Investigation-Workbench)**
+
+Explainable URL signals, reputation enrichment and investigation records, built so the reasoning is visible rather than implied.
+
+---
+
+## Tools
+
+`Python` · `scikit-learn` · `pandas` · `Microsoft Sentinel` · `KQL` · `Azure Log Analytics` · `Windows event logs` · `PowerShell` · `FastAPI` · `React` · `TypeScript` · `Git`
+
+---
+
+## Elsewhere
+
+Portfolio — [suraj-laxman-shanbhag.vercel.app](https://suraj-laxman-shanbhag.vercel.app)
+Kaggle — [kaggle.com/surajshanbhag15](https://www.kaggle.com/surajshanbhag15)
+LinkedIn — [linkedin.com/in/suraj-shanbhag](https://www.linkedin.com/in/suraj-shanbhag/)
+
+<sub>Open to opportunities in security operations, detection engineering and security research.</sub>
